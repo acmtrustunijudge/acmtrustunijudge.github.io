@@ -71,6 +71,10 @@
   .cta:focus-visible{outline:2px solid var(--b);outline-offset:3px;}
   .cta.cta-big{font-size:18px;padding:15px 32px;}
 
+  .submission-notice{background:#fff3dc;border-bottom:1px solid #ebd9b7;color:#573909;}
+  .submission-notice p{margin:0;padding:12px 0;font-size:15px;line-height:1.5;}
+  .submission-notice a{color:inherit;font-weight:600;text-underline-offset:2px;}
+
   /* hero */
   .hero{position:relative;padding:50px 0 0;overflow:hidden;}
   .hero::before{content:"";position:absolute;inset:-40% -20% auto -20%;height:600px;
@@ -209,6 +213,14 @@
   .submitrow .note{font-size:14px;color:var(--ink-3);}
   .submitrow .note:empty{display:none;}
 
+  /* frequently asked questions */
+  .faq-list{border:1px solid var(--line);border-radius:14px;background:var(--paper);box-shadow:var(--shadow);}
+  .faq-item{padding:18px clamp(16px,3vw,24px);}
+  .faq-item + .faq-item{border-top:1px solid var(--line);}
+  .faq-item h3{font-size:18px;}
+  .faq-item p{max-width:80ch;font-size:15.5px;}
+  .faq-item p + p{margin-top:10px;}
+
   /* reviewing + contact */
   .pc{display:flex;flex-wrap:wrap;gap:8px;}
   .pc-more{margin:0 0 12px;font-size:14.5px;color:var(--ink-2);}
@@ -274,6 +286,7 @@
     <nav class="nav" aria-label="Sections">
       <a href="#call">Call for papers</a>
       <a href="#dates">Dates</a>
+      <a href="#faq">FAQ</a>
       <a href="#program">Program</a>
       <a href="#organizers">Organizers</a>
       <a href="#committee">Reviewing</a>
@@ -281,6 +294,12 @@
     <a class="cta js-submit" href="#call">Submit a paper</a>
   </div>
 </div>
+
+<aside class="submission-notice" aria-label="UniJudge submission notice">
+  <div class="shell">
+    <p><strong>UniJudge submission notice.</strong> The ACM TRUST 2027 workshops page lists different deadlines and points to Microsoft CMT. Please follow the <a href="#dates">UniJudge deadlines</a> and submit directly through <a class="js-submit" href="https://openreview.net/group?id=ACM.org/TRUST/2027/Workshop/UniJudge" target="_blank" rel="noopener">OpenReview</a>.</p>
+  </div>
+</aside>
 
 <div class="hero">
   <div class="shell">
@@ -465,6 +484,32 @@
       </div>
     </div>
     <div class="rule reciprocal"><h3>Reciprocal reviewing</h3><p>Each direct submission must nominate at least one qualified coauthor who agrees to review for the workshop if invited. A qualified reviewer should have coauthored at least one peer-reviewed research publication in a relevant area. If no coauthor meets this criterion, indicate this when submitting to request an exemption. Nominations are subject to organizer approval.</p></div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-heading">
+  <div class="shell">
+    <h2 class="k" id="faq-heading">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="rule faq-item">
+        <h3>Can I submit work that is already publicly available as a preprint or technical report?</h3>
+        <p>Yes. The public availability of a non-peer-reviewed preprint or technical report (e.g., on arXiv or Zenodo) does not preclude submission to UniJudge. Submissions must otherwise comply with the eligibility requirements of the selected archival or non-archival track.</p>
+      </div>
+      <div class="rule faq-item">
+        <h3>Can I submit previously published research to the non-archival track?</h3>
+        <p>Yes. The non-archival track welcomes previously published or disseminated research relevant to the workshop&rsquo;s scope. Authors should disclose prior publication or dissemination to the organizers.</p>
+      </div>
+      <div class="rule faq-item">
+        <h3>How should I cite my own work under double-blind review?</h3>
+        <p>Authors should cite their previously published or publicly available related work in the third person, without explicitly identifying themselves as its authors.</p>
+        <p>If a publicly available preprint or technical report represents an earlier or more extensive version of the submission itself, authors may omit the citation during double-blind review and disclose the relationship privately to the organizers. The submitted manuscript must remain self-contained. Appropriate citations and disclosures should be restored in the camera-ready version.</p>
+        <p>Reviewers are expected to respect the double-blind process and refrain from deliberately seeking to identify authors.</p>
+      </div>
+      <div class="rule faq-item">
+        <h3>Which submission deadlines and platform should I follow?</h3>
+        <p>Please follow the <a href="#dates">deadlines</a> and <a href="#call">submission instructions</a> on the official UniJudge website. All direct submissions must be made through <a class="js-submit" href="https://openreview.net/group?id=ACM.org/TRUST/2027/Workshop/UniJudge" target="_blank" rel="noopener">OpenReview</a>.</p>
+      </div>
+    </div>
   </div>
 </section>
 
