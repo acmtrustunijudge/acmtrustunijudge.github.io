@@ -188,6 +188,7 @@
   .drow{display:grid;grid-template-columns:220px 1fr;gap:18px;padding:15px 22px;border-top:1px solid var(--line);align-items:baseline;}
   .drow:first-child{border-top:none;}
   .drow .when{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:17px;letter-spacing:-.012em;color:var(--ink);}
+  .drow .previous-date{display:block;color:var(--ink-2);font-size:13.5px;font-weight:500;}
   .drow.key{background:linear-gradient(90deg,var(--wash-a),transparent 70%);}
   .drow.key .when{color:var(--a-deep);}
   .drow .what{font-size:15.5px;color:var(--ink);}
@@ -567,8 +568,8 @@ var LEN_FULL  = 'Up to 9 pages';
 var LEN_SHORT = 'Up to 4 pages';
 var WORKSHOP_DAY = 'Date within March 7\u20139, 2027 to be announced';
 var DATES = [
-  {when:'December 18, 2026', what:'Abstract registration (direct)', key:true, hero:'Abstracts due'},
-  {when:'December 24, 2026', what:'Paper submission deadline (direct)', key:true, hero:'Submissions due'},
+  {when:'December 18, 2026', what:'Abstract registration (direct)', key:true, hero:'Abstracts due', previousDate:'December 11, 2026'},
+  {when:'December 24, 2026', what:'Paper submission deadline (direct)', key:true, hero:'Submissions due', previousDate:'December 18, 2026'},
   {when:'January 8, 2027', what:'ARR commitment deadline', key:true, hero:'ARR commitments due'},
   {when:'January 22, 2027',  what:'Acceptance notification', key:true, hero:'Notification'},
   {when:'February 19, 2027', what:'PMLR camera-ready deadline', note:'Accepted archival papers only', key:true},
@@ -629,7 +630,8 @@ var ORGANIZERS = [
 
   var dl = '';
   DATES.forEach(function(d){
-    dl += '<div class="drow' + (d.key ? ' key' : '') + '"><span class="when">' + esc(d.when) + '</span>'
+    var previousDate = d.previousDate ? '<span class="previous-date">Was <s>' + esc(d.previousDate) + '</s></span>' : '';
+    dl += '<div class="drow' + (d.key ? ' key' : '') + '"><span class="when">' + previousDate + esc(d.when) + '</span>'
         + '<span class="what">' + esc(d.what) + (d.note ? '<small>' + esc(d.note) + '</small>' : '') + '</span></div>';
   });
   document.getElementById('datelist').innerHTML = dl;
