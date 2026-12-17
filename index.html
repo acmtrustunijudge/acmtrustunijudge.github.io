@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The First Workshop on Universal Judges | UniJudge @ ACM TRUST 2027</title>
-<meta name="description" content="The First Workshop on Universal Judges (UniJudge @ ACM TRUST 2027). Reliable judging across languages and modalities. Washington, DC, March 7–9, 2027. Call for papers open.">
+<meta name="description" content="The First Workshop on Universal Judges (UniJudge @ ACM TRUST 2027). Reliable judging across languages and modalities. George Mason University, Arlington, VA, Sunday, March 7, 2027. Call for papers open.">
 <link rel="canonical" href="https://acmtrustunijudge.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The First Workshop on Universal Judges">
-<meta property="og:description" content="UniJudge @ ACM TRUST 2027. Call for papers on reliable judging across languages, modalities and representations. Washington, DC, March 7–9, 2027.">
+<meta property="og:description" content="UniJudge @ ACM TRUST 2027. Call for papers on reliable judging across languages, modalities and representations. George Mason University, Arlington, VA, Sunday, March 7, 2027.">
 <meta property="og:url" content="https://acmtrustunijudge.github.io/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%96%EF%B8%8F%3C/text%3E%3C/svg%3E">
@@ -122,14 +122,11 @@
   .also b{color:var(--ink);font-weight:600;}
 
   /* speakers */
-  .speakers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .speakers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
   .sp-card{border:1px solid var(--line);border-radius:14px;padding:22px 20px;background:var(--paper);box-shadow:var(--shadow);position:relative;overflow:hidden;display:flex;flex-direction:column;gap:7px;}
   .sp-card::after{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,var(--a),var(--b));}
-  .sp-card.pending::after{opacity:.25;}
   .sp-card h3{font-size:18px;letter-spacing:-.015em;}
-  .sp-card .aff{font-size:13.5px;color:var(--ink-3);margin:0;}
-  .state{margin-top:6px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--a-deep);}
-  .sp-card.pending .state{color:var(--ink-3);}
+  .sp-card .aff{font-size:13.5px;color:var(--ink-2);margin:0;}
 
   .panel{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px;background:linear-gradient(120deg,var(--wash-a),var(--wash-b));}
   .panel h3{font-size:20px;letter-spacing:-.016em;}
@@ -163,9 +160,9 @@
   .ava img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
   .who{display:flex;flex-direction:column;gap:4px;min-width:0;}
   .org b{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:17px;letter-spacing:-.016em;color:var(--ink);line-height:1.2;}
-  .org-name{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px;}
-  .org-name:hover,.org-name:hover b{color:var(--a-deep);text-decoration-color:currentColor;}
-  .org-name:focus-visible{outline:2px solid var(--b);outline-offset:4px;border-radius:2px;}
+  .sp-card a,.org-name{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px;}
+  .sp-card a:hover,.org-name:hover,.org-name:hover b{color:var(--a-deep);text-decoration-color:currentColor;}
+  .sp-card a:focus-visible,.org-name:focus-visible{outline:2px solid var(--b);outline-offset:4px;border-radius:2px;}
   .org .aff{font-size:13px;color:var(--ink-3);line-height:1.35;}
   .org .role{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--b-deep);}
 
@@ -173,6 +170,7 @@
   footer{margin-top:50px;border-top:1px solid var(--line);background:var(--paper);padding:48px 0 56px;}
   .foot{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;}
   .foot p{margin:0;color:var(--ink-2);font-size:16px;max-width:46ch;}
+  .foot p a{color:var(--a-deep);}
   .foot .mono{display:block;margin-top:8px;font-size:12.5px;color:var(--ink-3);letter-spacing:.03em;}
 
   /* nav */
@@ -230,6 +228,11 @@
   .contact{margin:0;font-size:16px;color:var(--ink-2);max-width:66ch;}
   #reviewer-form + .contact{margin-top:12px;}
 
+  @media (min-width:981px) and (max-width:1060px){
+    .bar .shell{gap:12px;}
+    .nav{gap:2px;}
+    .nav a{padding-inline:7px;}
+  }
   @media (max-width:1000px){ .orgs{grid-template-columns:repeat(2,1fr);} }
   @media (max-width:980px){ .nav{display:none;} }
   @media (max-width:860px){ .tracks{grid-template-columns:1fr;} .rules{grid-template-columns:1fr;} }
@@ -239,7 +242,7 @@
     .hero-grid{grid-template-columns:1fr;gap:22px;}
     .art{max-width:460px;opacity:.85;}
   }
-  @media (max-width:860px){ .speakers{grid-template-columns:1fr 1fr;} .call{grid-template-columns:1fr;} }
+  @media (max-width:860px){ .call{grid-template-columns:1fr;} }
   @media (max-width:760px){ .venue{display:none;} }
   @media (max-width:640px){
     .shell{padding:0 18px;}
@@ -284,12 +287,13 @@
 <div class="bar">
   <div class="shell">
     <span class="mark">UniJudge<i>.</i></span>
-    <span class="venue">ACM TRUST 2027 &middot; Washington, DC</span>
+    <span class="venue">ACM TRUST 2027 &middot; Arlington, VA</span>
     <span class="sp"></span>
     <nav class="nav" aria-label="Sections">
       <a href="#call">Call for papers</a>
       <a href="#dates">Dates</a>
       <a href="#faq">FAQ</a>
+      <a href="#speakers">Speakers</a>
       <a href="#program">Program</a>
       <a href="#organizers">Organizers</a>
       <a href="#committee">Reviewing</a>
@@ -308,7 +312,7 @@
   <div class="shell">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Washington, DC &middot; March 7&ndash;9, 2027</p>
+        <p class="eyebrow">George Mason University &middot; Arlington, VA &middot; Sunday, March 7, 2027</p>
         <h1>The First Workshop on <em>Universal Judges</em></h1>
         <p class="short-name">UniJudge @ ACM TRUST 2027</p>
         <p class="sub">Reliable judging across languages and modalities</p>
@@ -406,11 +410,18 @@
   </div>
 </section>
 
-<section>
+<section id="speakers" aria-labelledby="speakers-heading">
   <div class="shell">
-    <p class="k">Invited speakers</p>
+    <h2 class="k" id="speakers-heading">Keynote Speakers</h2>
     <div class="speakers">
-      <div class="sp-card pending"><h3>Upcoming</h3></div>
+      <div class="sp-card">
+        <h3><a href="https://www.engineering.upenn.edu/~danroth/">Dan Roth</a></h3>
+        <p class="aff">University of Pennsylvania</p>
+      </div>
+      <div class="sp-card">
+        <h3><a href="https://kentonmurray.com/index.html">Kenton Murray</a></h3>
+        <p class="aff">George Mason University</p>
+      </div>
     </div>
     <div class="panel">
       <h3>Panel: What would it take to build a universal judge?</h3>
@@ -425,7 +436,7 @@
 <section id="program">
   <div class="shell">
     <p class="k">Tentative program</p>
-    <p class="cfp-intro">Schedule subject to change. All session times are in Eastern Time (ET), local to Washington, DC.</p>
+    <p class="cfp-intro">Schedule subject to change. All session times are in Eastern Time (ET).</p>
     <div class="prog">
       <div class="row"><time>09:00&ndash;09:10</time><div class="what">Opening remarks</div></div>
       <div class="row hl"><time>09:10&ndash;10:00</time><div class="what">Keynote</div></div>
@@ -540,7 +551,7 @@
 <footer>
   <div class="shell">
     <div class="foot">
-      <p>The First Workshop on Universal Judges (UniJudge @ ACM TRUST 2027) is a full-day workshop in Washington, DC.
+      <p>The First Workshop on Universal Judges (UniJudge @ ACM TRUST 2027) is a full-day workshop at George Mason University&rsquo;s <a href="https://masonsquare.gmu.edu/thrive/campus-access">Mason Square campus</a> in Arlington, VA.
         <span class="mono js-footdate"></span></p>
       <a class="cta cta-big js-submit" href="#" target="_blank" rel="noopener">Submit a paper</a>
     </div>
@@ -568,14 +579,14 @@ var ARR_COMMIT_URL = 'https://openreview.net/group?id=ACM.org/TRUST/2027/Worksho
    --------------------------------------------------------------------------- */
 var LEN_FULL  = 'Up to 9 pages';
 var LEN_SHORT = 'Up to 4 pages';
-var WORKSHOP_DAY = 'Date within March 7\u20139, 2027 to be announced';
+var WORKSHOP_DAY = 'Sunday, March 7, 2027';
 var DATES = [
   {when:'December 18, 2026', what:'Abstract registration (direct)', key:true, hero:'Abstracts due', previousDate:'December 11, 2026'},
   {when:'December 24, 2026', what:'Paper submission deadline (direct)', key:true, hero:'Submissions due', previousDate:'December 18, 2026'},
   {when:'January 8, 2027', what:'ARR commitment deadline', key:true, hero:'ARR commitments due'},
   {when:'January 22, 2027',  what:'Acceptance notification', key:true, hero:'Notification'},
   {when:'February 19, 2027', what:'PMLR camera-ready deadline', note:'Accepted archival papers only', key:true},
-  {when:'March 7\u20139, 2027', what:'UniJudge @ ACM TRUST 2027', note:'Washington, DC \u00b7 hybrid', key:true, hero:'Workshop'}
+  {when:'Sunday, March 7, 2027', what:'UniJudge @ ACM TRUST 2027', note:'George Mason University, Arlington, VA \u00b7 hybrid', key:true, hero:'Workshop'}
 ];
 
 /* ---------------------------------------------------------------------------
